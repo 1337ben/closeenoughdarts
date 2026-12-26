@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de" data-k="neon"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'sha256-4PsLazt/4P5XzbSY1rYJV6QXUXYVIkw8mPFUw75+EdA=' 'sha256-aCJXrYh59O3T5c2kZv+byC/F4NldTRY6TIkSlQxt1zY=' 'sha256-gZDh8t+nHYo/itHKfa9yzf4EpamhQ2jCLUyoEmIJXOI=';style-src 'unsafe-inline';img-src 'self' data:;font-src data:;manifest-src 'self';worker-src 'self';connect-src 'self';base-uri 'none';form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<html lang="de" data-k="neon"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'sha256-JTBhF4lpLFbMbjEdMr8HMvO5E3jTVKIh3Sq+WCF5kWU=' 'sha256-GOw9CM4u9pvWzRWVy2T5uMXS9TCFfxEOXBrYuMjeLMw=' 'sha256-gZDh8t+nHYo/itHKfa9yzf4EpamhQ2jCLUyoEmIJXOI=';style-src 'unsafe-inline';img-src 'self' data:;font-src data:;manifest-src 'self';worker-src 'self';connect-src 'self';base-uri 'none';form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Close Enough Darts</title>
 <meta name="description" content="Punktezähler für Saugnapf-Darts und klassische Darts (301, 501, Cricket), für 1 bis 8 Spieler."><meta name="robots" content="noindex"><meta name="apple-mobile-web-app-title" content="Close Enough"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
 <meta name="theme-color" content="#0c0616" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#0c0616" media="(prefers-color-scheme:dark)">
@@ -388,6 +388,9 @@ main,.hero{max-width:720px}#res .foot>div,#log .bar>div{max-width:800px}
 @media(max-width:739px){#keys.k.e2:is(.n7,.n8) button>span{font-size:12px}}
 @media(max-width:560px){#dB .aw div{grid-template-columns:minmax(0,1fr);gap:3px;align-content:start}#dB .aw .num{text-align:left;grid-area:auto}#dB .aw .num small{display:inline;max-width:none}}
 @media(min-width:740px) and (min-height:900px) and (orientation:portrait),(min-width:960px) and (min-height:560px) and (orientation:landscape){:root[data-g=k] #game:has(:is(.n5,.n6,.n7,.n8)){padding-bottom:calc(18px + env(safe-area-inset-bottom,0px))}#game.brt .bar>div>div{min-width:0}#game.brt #gT{font-size:24px;line-height:1.1;overflow-wrap:anywhere;hyphens:auto}}
+#eb{flex:0 1 36%;min-width:0;font-size:15px;line-height:1.15;padding:6px 10px}#eb+.go{min-width:0}
+@media(max-width:739px){#eK:has(#go2:not([hidden])) .btn:not(.go){flex:1 1 40%}}
+@media(min-width:740px) and (min-height:900px) and (orientation:portrait),(min-width:960px) and (min-height:560px) and (orientation:landscape){#eb{flex:0 1 26%;font-size:19px}#game.brt #eb{flex-basis:42%;font-size:17px}}
 #cr{margin:2px 0 0;text-align:center;font-size:13px;color:var(--dim)}</style></head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="defs"></defs></svg>
 
@@ -425,7 +428,7 @@ main,.hero{max-width:720px}#res .foot>div,#log .bar>div{max-width:800px}
 <div class="bar"><div><div><h1 id="gT"></h1><p id="gS"></p></div><button class="btn rnd tb" id="hB" aria-label="Verlauf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12A8.500 8.500 0 1 0 7 5.500M7 2V6H11M12 7.500V12L15 14"/></svg></button><button class="btn rnd tb" id="view"></button><button class="btn rnd" id="snd"></button><button class="btn rnd" id="quit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18"/></svg></button></div></div>
 <main><div class="tm" id="tm"></div><div id="rows"></div>
 <div id="hw"><div class="sg"><h2>Runden</h2><p class="small dim" style="margin:0 6px 8px">Runde antippen, um sie zu korrigieren.</p></div><div class="kg"><h2>Aufnahmen</h2><p class="small dim" style="margin:0 6px 8px">Aufnahme antippen, um sie zu korrigieren.</p></div><div class="card" id="hist"></div></div></main>
-<div id="pad"><div><div class="ph"><p id="padT" aria-live="polite"></p><button id="fall">Dart umgefallen</button></div><div id="keys"></div><div class="row" style="flex-wrap:nowrap"><button class="btn" id="cancel" style="flex:none" hidden>Abbrechen</button><button class="btn go" id="done"></button></div></div></div>
+<div id="pad"><div><div class="ph"><p id="padT" aria-live="polite"></p><button id="fall">Dart umgefallen</button></div><div id="keys"></div><div class="row" style="flex-wrap:nowrap"><button class="btn" id="cancel" style="flex:none" hidden>Abbrechen</button><button class="btn" id="eb" hidden>Spiel beenden</button><button class="btn go" id="done"></button></div></div></div>
 </section>
 
 <section id="res" hidden>
@@ -771,7 +774,8 @@ const TX=[
 ["Bild speichern", "Save image", "Enregistrer l’image", "Guardar imagen", "Salva immagine", "Afbeelding opslaan", "Zapisz obraz", "Resmi kaydet"],
 ["Du kannst das Bild auch gedrückt halten und so sichern oder verschicken.", "You can also press and hold the image to save or send it.", "Tu peux aussi appuyer longuement sur l’image pour l’enregistrer ou l’envoyer.", "También puedes mantener pulsada la imagen para guardarla o enviarla.", "Puoi anche tenere premuta l’immagine per salvarla o inviarla.", "Je kunt de afbeelding ook ingedrukt houden om hem te bewaren of te versturen.", "Możesz też przytrzymać obraz, aby go zapisać lub wysłać.", "Kaydetmek ya da göndermek için resme basılı da tutabilirsin."],
 ["Das geht hier nicht. Halte das Bild gedrückt, um es zu sichern.", "That doesn’t work here. Press and hold the image to save it.", "Impossible ici. Appuie longuement sur l’image pour l’enregistrer.", "Aquí no es posible. Mantén pulsada la imagen para guardarla.", "Qui non è possibile. Tieni premuta l’immagine per salvarla.", "Dat lukt hier niet. Houd de afbeelding ingedrukt om hem te bewaren.", "Tutaj to nie działa. Przytrzymaj obraz, aby go zapisać.", "Burada olmuyor. Kaydetmek için resme basılı tut."],
-["Nach dem ersten Öffnen startet die App auch ohne Internet.", "After opening it once, the app also starts without internet.", "Après une première ouverture, l’app démarre aussi sans internet.", "Tras abrirla una vez, la app también arranca sin internet.", "Dopo la prima apertura, l’app si avvia anche senza internet.", "Na één keer openen start de app ook zonder internet.", "Po pierwszym otwarciu aplikacja działa też bez internetu.", "Bir kez açıldıktan sonra uygulama internetsiz de başlar."]
+["Nach dem ersten Öffnen startet die App auch ohne Internet.", "After opening it once, the app also starts without internet.", "Après une première ouverture, l’app démarre aussi sans internet.", "Tras abrirla una vez, la app también arranca sin internet.", "Dopo la prima apertura, l’app si avvia anche senza internet.", "Na één keer openen start de app ook zonder internet.", "Po pierwszym otwarciu aplikacja działa też bez internetu.", "Bir kez açıldıktan sonra uygulama internetsiz de başlar."],
+["Die laufende Runde zählt nicht mit.", "The current round doesn’t count.", "La manche en cours ne compte pas.", "La ronda en curso no cuenta.", "Il round in corso non conta.", "De lopende ronde telt niet mee.", "Bieżąca runda się nie liczy.", "Devam eden tur sayılmaz."]
 ];
 const TM=new Map(TX.map(x=>[x[0],x]));let LG='de';
 const _=(t,...a)=>(TM.get(t)?.[Math.max(0,LANGS.findIndex(l=>l[0]===LG))]??t).replace(/\{(\d)\}/g,(m,i)=>a[i]);
@@ -1090,7 +1094,7 @@ function game(){
  fresh1=null;lit=T0;
  if(TAB.matches)glide(old);else for(const e of $('rows').children){const a=old.get(e.dataset.id);if(!a?.height)continue;const b=e.getBoundingClientRect(),dy=a.top-b.top;if(Math.abs(dy)>2){const far=dy<-90;anim(e,far?[{transform:`translateY(${dy}px)`,opacity:1},{opacity:0,offset:.4},{transform:'none',opacity:1}]:[{transform:`translateY(${dy}px) scale(${e.classList.contains('big')?.94:1})`},{transform:'none'}],{duration:420,easing:far?'ease-in-out':SPR})}}
  $('hw').hidden=$('hB').disabled=ed||!g.n;$('hist').innerHTML=g.log.map((t,i)=>`<button data-r="${i}"><b>${_('Runde {0}',i+1)}</b><span>${esc(t)}</span></button>`).reverse().join('');
- pad();$('cancel').hidden=!ed;$('done').textContent=_(ed?'Speichern':'Runde werten');bot();save()}
+ pad();$('cancel').hidden=!ed;$('eb').hidden=ed||!endless();$('eb').disabled=!S.R.length;$('done').textContent=_(ed?'Speichern':'Runde werten');bot();save()}
 function pad(msg){
  const[p,i]=S.act,pl=S.P.find(q=>q.id===p);
  const open=alive(play(S.P,S.cfg,pre())).flatMap(q=>S.cur[q.id]).filter(x=>!x).length;
@@ -1136,8 +1140,10 @@ $('hist').onclick=e=>{const b=e.target.closest('button');if(b)(K()?dedit:edit)(+
 $('cancel').onclick=()=>{flush();if(K())return dcancel();S.edit=null;S.ask=S.fall=false;S.cur=S.hold||empty();S.hold=null;S.act=null;if(play(S.P,S.cfg,S.R).end){show('end');end()}else game()};
 const endless=()=>MO[S.cfg.mode].opt==='target'&&!S.cfg.target;
 /* Endlos: von Hand beenden, gewertet werden die abgeschlossenen Runden */
+$('eb').onclick=()=>stop();
 function stop(){
- $('dB').innerHTML=`<h2 style="margin-top:0">${_('Spiel beenden?')}</h2><p>${_('Gewertet werden alle abgeschlossenen Runden.')}</p><button class="btn go" id="qE" style="margin-top:14px">${_('Spiel beenden')}</button><div class="row" style="margin-top:10px"><button class="btn" id="qY">${_('Ohne Wertung abbrechen')}</button><button class="btn" id="qN">${_('Weiterspielen')}</button></div>`;
+ const lf=S.scr==='game'&&Object.values(S.cur||{}).flat().some(x=>x);
+ $('dB').innerHTML=`<h2 style="margin-top:0">${_('Spiel beenden?')}</h2><p>${_('Gewertet werden alle abgeschlossenen Runden.')}${lf?' '+_('Die laufende Runde zählt nicht mit.'):''}</p><button class="btn go" id="qE" style="margin-top:14px">${_('Spiel beenden')}</button><div class="row" style="margin-top:10px"><button class="btn" id="qY">${_('Ohne Wertung abbrechen')}</button><button class="btn" id="qN">${_('Weiterspielen')}</button></div>`;
  $('qE').onclick=()=>{$('dlg').close();flush();S.ask=S.fall=S.wig=false;S.edit=S.hold=null;S.cfg.stop=S.R.length;after()};
  $('qY').onclick=quitNow;$('qN').onclick=()=>$('dlg').close();$('dlg').showModal()}
 const quitNow=()=>{flush();unstore(S.gid);$('dlg').close();S.R=[];S.V=[];S.sel=S.ed=null;S.ask=S.fall=false;S.edit=S.hold=null;show('setup');setup()};
@@ -1398,7 +1404,7 @@ function dpad(...a){
  $('keys').className='k'+(eig?' e2 n'+eig.length:'')+(c?' c':'')+(S.md?' mo':'')+(ed?' e':'');
  keys(BV()?`<button class="w2" data-n="0">${_('Daneben')}</button>`+un:eig?eig.join('')+w0+(ed?'':un):mod+(c?[...CF,0].map(B).join('')+(ed?'':un):Array.from({length:20},(_,i)=>B(i+1)).join('')+B(25)+`<button class="w2" data-n="0">${_('Daneben')}</button>`+un));
  $('fall').hidden=true;$('pad').querySelector('.ph').classList.toggle('sh',ed);$('padT').className='';$('padT').textContent=ed?_('Tippe oben den falschen Dart an und dann das richtige Feld.'):'';
- $('done').hidden=$('cancel').hidden=!ed;$('done').disabled=false;$('done').classList.remove('ready');if(ed)$('done').textContent=_('Speichern')}
+ $('eb').hidden=true;$('done').hidden=$('cancel').hidden=!ed;$('done').disabled=false;$('done').classList.remove('ready');if(ed)$('done').textContent=_('Speichern')}
 function dput(n,q){
  const c=DC(),d={n,m:n?S.md||1:1,...q};if(n===25&&d.m===3)return;flush();
  let r=dplay(S.P,c,S.V),i=S.V.length-1,j;const open=r.cur?.i===i;
