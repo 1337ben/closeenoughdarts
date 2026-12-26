@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de" data-k="neon"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'sha256-JTBhF4lpLFbMbjEdMr8HMvO5E3jTVKIh3Sq+WCF5kWU=' 'sha256-GOw9CM4u9pvWzRWVy2T5uMXS9TCFfxEOXBrYuMjeLMw=' 'sha256-gZDh8t+nHYo/itHKfa9yzf4EpamhQ2jCLUyoEmIJXOI=';style-src 'unsafe-inline';img-src 'self' data:;font-src data:;manifest-src 'self';worker-src 'self';connect-src 'self';base-uri 'none';form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<html lang="de" data-k="neon"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'sha256-JTBhF4lpLFbMbjEdMr8HMvO5E3jTVKIh3Sq+WCF5kWU=' 'sha256-9kIlQ3d6YKwemXiYwLAcHG/xiSuK4u5KWvYBw+LQDA4=' 'sha256-gZDh8t+nHYo/itHKfa9yzf4EpamhQ2jCLUyoEmIJXOI=';style-src 'unsafe-inline';img-src 'self' data:;font-src data:;manifest-src 'self';worker-src 'self';connect-src 'self';base-uri 'none';form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Close Enough Darts</title>
 <meta name="description" content="Punktezähler für Saugnapf-Darts und klassische Darts (301, 501, Cricket), für 1 bis 8 Spieler."><meta name="robots" content="noindex"><meta name="apple-mobile-web-app-title" content="Close Enough"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
 <meta name="theme-color" content="#0c0616" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#0c0616" media="(prefers-color-scheme:dark)">
@@ -388,9 +388,8 @@ main,.hero{max-width:720px}#res .foot>div,#log .bar>div{max-width:800px}
 @media(max-width:739px){#keys.k.e2:is(.n7,.n8) button>span{font-size:12px}}
 @media(max-width:560px){#dB .aw div{grid-template-columns:minmax(0,1fr);gap:3px;align-content:start}#dB .aw .num{text-align:left;grid-area:auto}#dB .aw .num small{display:inline;max-width:none}}
 @media(min-width:740px) and (min-height:900px) and (orientation:portrait),(min-width:960px) and (min-height:560px) and (orientation:landscape){:root[data-g=k] #game:has(:is(.n5,.n6,.n7,.n8)){padding-bottom:calc(18px + env(safe-area-inset-bottom,0px))}#game.brt .bar>div>div{min-width:0}#game.brt #gT{font-size:24px;line-height:1.1;overflow-wrap:anywhere;hyphens:auto}}
-#eb{flex:0 1 36%;min-width:0;font-size:15px;line-height:1.15;padding:6px 10px}#eb+.go{min-width:0}
+.foot>div:has(#eb:not([hidden])){flex-wrap:wrap}.foot #eb{flex:1 0 100%;min-height:50px;font-size:17px}#res:has(#eb:not([hidden])) main{padding-bottom:70px}
 @media(max-width:739px){#eK:has(#go2:not([hidden])) .btn:not(.go){flex:1 1 40%}}
-@media(min-width:740px) and (min-height:900px) and (orientation:portrait),(min-width:960px) and (min-height:560px) and (orientation:landscape){#eb{flex:0 1 26%;font-size:19px}#game.brt #eb{flex-basis:42%;font-size:17px}}
 #cr{margin:2px 0 0;text-align:center;font-size:13px;color:var(--dim)}</style></head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="defs"></defs></svg>
 
@@ -428,12 +427,12 @@ main,.hero{max-width:720px}#res .foot>div,#log .bar>div{max-width:800px}
 <div class="bar"><div><div><h1 id="gT"></h1><p id="gS"></p></div><button class="btn rnd tb" id="hB" aria-label="Verlauf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12A8.500 8.500 0 1 0 7 5.500M7 2V6H11M12 7.500V12L15 14"/></svg></button><button class="btn rnd tb" id="view"></button><button class="btn rnd" id="snd"></button><button class="btn rnd" id="quit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18"/></svg></button></div></div>
 <main><div class="tm" id="tm"></div><div id="rows"></div>
 <div id="hw"><div class="sg"><h2>Runden</h2><p class="small dim" style="margin:0 6px 8px">Runde antippen, um sie zu korrigieren.</p></div><div class="kg"><h2>Aufnahmen</h2><p class="small dim" style="margin:0 6px 8px">Aufnahme antippen, um sie zu korrigieren.</p></div><div class="card" id="hist"></div></div></main>
-<div id="pad"><div><div class="ph"><p id="padT" aria-live="polite"></p><button id="fall">Dart umgefallen</button></div><div id="keys"></div><div class="row" style="flex-wrap:nowrap"><button class="btn" id="cancel" style="flex:none" hidden>Abbrechen</button><button class="btn" id="eb" hidden>Spiel beenden</button><button class="btn go" id="done"></button></div></div></div>
+<div id="pad"><div><div class="ph"><p id="padT" aria-live="polite"></p><button id="fall">Dart umgefallen</button></div><div id="keys"></div><div class="row" style="flex-wrap:nowrap"><button class="btn" id="cancel" style="flex:none" hidden>Abbrechen</button><button class="btn go" id="done"></button></div></div></div>
 </section>
 
 <section id="res" hidden>
 <main id="rB" aria-live="polite"></main>
-<div class="foot"><div><button class="btn" id="rR"></button><button class="btn go" id="rN"></button></div></div>
+<div class="foot"><div><button class="btn" id="rR"></button><button class="btn go" id="rN"></button><button class="btn" id="eb" hidden>Spiel beenden</button></div></div>
 </section>
 
 <section id="end" hidden>
@@ -1094,7 +1093,7 @@ function game(){
  fresh1=null;lit=T0;
  if(TAB.matches)glide(old);else for(const e of $('rows').children){const a=old.get(e.dataset.id);if(!a?.height)continue;const b=e.getBoundingClientRect(),dy=a.top-b.top;if(Math.abs(dy)>2){const far=dy<-90;anim(e,far?[{transform:`translateY(${dy}px)`,opacity:1},{opacity:0,offset:.4},{transform:'none',opacity:1}]:[{transform:`translateY(${dy}px) scale(${e.classList.contains('big')?.94:1})`},{transform:'none'}],{duration:420,easing:far?'ease-in-out':SPR})}}
  $('hw').hidden=$('hB').disabled=ed||!g.n;$('hist').innerHTML=g.log.map((t,i)=>`<button data-r="${i}"><b>${_('Runde {0}',i+1)}</b><span>${esc(t)}</span></button>`).reverse().join('');
- pad();$('cancel').hidden=!ed;$('eb').hidden=ed||!endless();$('eb').disabled=!S.R.length;$('done').textContent=_(ed?'Speichern':'Runde werten');bot();save()}
+ pad();$('cancel').hidden=!ed;$('done').textContent=_(ed?'Speichern':'Runde werten');bot();save()}
 function pad(msg){
  const[p,i]=S.act,pl=S.P.find(q=>q.id===p);
  const open=alive(play(S.P,S.cfg,pre())).flatMap(q=>S.cur[q.id]).filter(x=>!x).length;
@@ -1140,7 +1139,7 @@ $('hist').onclick=e=>{const b=e.target.closest('button');if(b)(K()?dedit:edit)(+
 $('cancel').onclick=()=>{flush();if(K())return dcancel();S.edit=null;S.ask=S.fall=false;S.cur=S.hold||empty();S.hold=null;S.act=null;if(play(S.P,S.cfg,S.R).end){show('end');end()}else game()};
 const endless=()=>MO[S.cfg.mode].opt==='target'&&!S.cfg.target;
 /* Endlos: von Hand beenden, gewertet werden die abgeschlossenen Runden */
-$('eb').onclick=()=>stop();
+$('eb').onclick=()=>{if(performance.now()-shT>=350)stop()};
 function stop(){
  const lf=S.scr==='game'&&Object.values(S.cur||{}).flat().some(x=>x);
  $('dB').innerHTML=`<h2 style="margin-top:0">${_('Spiel beenden?')}</h2><p>${_('Gewertet werden alle abgeschlossenen Runden.')}${lf?' '+_('Die laufende Runde zählt nicht mit.'):''}</p><button class="btn go" id="qE" style="margin-top:14px">${_('Spiel beenden')}</button><div class="row" style="margin-top:10px"><button class="btn" id="qY">${_('Ohne Wertung abbrechen')}</button><button class="btn" id="qN">${_('Weiterspielen')}</button></div>`;
@@ -1160,7 +1159,7 @@ function res(){
  if(K())return dres();
  defs();const n=S.R.length,g=play(S.P,S.cfg,S.R),v=play(S.P,S.cfg,S.R.slice(0,-1)),x=g.info[n-1],m=S.cfg.mode;
  if(!x||g.end){show(g.end?'end':'game');return g.end?end():game()}
- $('rN').textContent=_('Weiter');$('rR').hidden=g.solo;$('rR').textContent=_(S.rk?'Zurück':'Rangliste');
+ $('eb').hidden=!endless();$('rN').textContent=_('Weiter');$('rR').hidden=g.solo;$('rR').textContent=_(S.rk?'Zurück':'Rangliste');
  if(S.rk){
   const L=rank(g),O=rank(v),ld=lead(g);
   $('rB').innerHTML=`<div class="rh" style="padding-bottom:18px"><p class="lb">${_('Runde {0}',n)}</p><h1>${_('Rangliste')}</h1></div><div id="rL">${L.map((u,i)=>{const st=state(u),w=v.U.find(a=>a.id===u.id),d=n>1?place(O,O.indexOf(w))-place(L,i):0;return`<div class="rk ${u.out?'out':''}">${fill(hue(u.m[0].col),part(u,g))}<span class="num pl2">${place(L,i)}.</span><div class="ic">${ico(u)}</div><div><b>${esc(u.n)} ${ld.has(u)?crown():''}</b>${st&&!u.out?`<small class="${st[0]}">${st[1]}</small>`:''}</div><span>${d?`<span class="mv">${d>0?'▲':'▼'} ${Math.abs(d)}</span>`:''}</span><span class="num">${u.out?_('raus'):score(u)}</span></div>`}).join('')}</div>`;
@@ -1177,8 +1176,7 @@ function res(){
  else{h=top.map(u=>u.n).join(', ');gain=x.raw[0].v}
  if(x.back.length)sub+=(sub?' · ':'')+x.back.map(i=>un(i).n+': '+_('drüber, zurück auf {0}',un(i).pts)).join(', ');
  const c=hue(ds[0].m[0].col),mx=Math.max(1,x.raw[0].v);
- $('rB').innerHTML=`<div class="rh" style="--c:${c}">${lost?'':film()}<p class="lb">${_('Runde {0}',n)}</p>${lost?`<div class="ds ${lost&&ds.length>1?'multi':''}">${ds.slice(0,lost?3:4).map((u,i)=>`<i class="${lost?'lost':''}" style="animation-delay:${i*90}ms">${ico(u)}</i>`).join('')}</div>`:''}<h1 class="${h.length>26?'long':''}">${esc(h)}</h1>${gain!=null?`<div class="gain num">+${gain}</div>`:''}${sub?`<p class="sub">${esc(sub)}</p>`:''}</div>${g.solo?'':`<div class="card">${x.raw.map(a=>{const u=un(a.id);return`<div class="rb"><div class="ic">${ico(u)}</div><div><b>${esc(u.n)}</b><span class="tr"><i style="width:${a.v/mx*100}%;background:${hue(u.m[0].col)}"></i></span></div><span class="num">${a.v}</span></div>`}).join('')}</div>`}${endless()?`<button class="btn" id="rS" style="width:100%;margin-top:14px">${_('Spiel beenden')}</button>`:''}<button class="lnk" id="rF">${_('Runde {0} korrigieren',n)}</button>`;
- if($('rS'))$('rS').onclick=stop;
+ $('rB').innerHTML=`<div class="rh" style="--c:${c}">${lost?'':film()}<p class="lb">${_('Runde {0}',n)}</p>${lost?`<div class="ds ${lost&&ds.length>1?'multi':''}">${ds.slice(0,lost?3:4).map((u,i)=>`<i class="${lost?'lost':''}" style="animation-delay:${i*90}ms">${ico(u)}</i>`).join('')}</div>`:''}<h1 class="${h.length>26?'long':''}">${esc(h)}</h1>${gain!=null?`<div class="gain num">+${gain}</div>`:''}${sub?`<p class="sub">${esc(sub)}</p>`:''}</div>${g.solo?'':`<div class="card">${x.raw.map(a=>{const u=un(a.id);return`<div class="rb"><div class="ic">${ico(u)}</div><div><b>${esc(u.n)}</b><span class="tr"><i style="width:${a.v/mx*100}%;background:${hue(u.m[0].col)}"></i></span></div><span class="num">${a.v}</span></div>`}).join('')}</div>`}<button class="lnk" id="rF">${_('Runde {0} korrigieren',n)}</button>`;
  $('rF').onclick=()=>edit(S.R.length-1);
  $('rB').querySelectorAll('.tr i').forEach((e,i)=>anim(e,[{transform:'scaleX(0)'},{transform:'none'}],{duration:600,delay:350+i*60,easing:'cubic-bezier(.2,.8,.3,1)',fill:'backwards'}));
  if(gain){roll($('rB').querySelector('.gain'),0,gain,500,400,'+');if(!RM.matches)setTimeout(()=>{const r=$('rB').querySelector('.ds')?.getBoundingClientRect();if(S.scr==='res'&&!S.rk&&r)burst(r.left+r.width/2,r.top+r.height*.7,c,gain>=5?24:12,gain>=5?170:110)},340)}
@@ -1404,7 +1402,7 @@ function dpad(...a){
  $('keys').className='k'+(eig?' e2 n'+eig.length:'')+(c?' c':'')+(S.md?' mo':'')+(ed?' e':'');
  keys(BV()?`<button class="w2" data-n="0">${_('Daneben')}</button>`+un:eig?eig.join('')+w0+(ed?'':un):mod+(c?[...CF,0].map(B).join('')+(ed?'':un):Array.from({length:20},(_,i)=>B(i+1)).join('')+B(25)+`<button class="w2" data-n="0">${_('Daneben')}</button>`+un));
  $('fall').hidden=true;$('pad').querySelector('.ph').classList.toggle('sh',ed);$('padT').className='';$('padT').textContent=ed?_('Tippe oben den falschen Dart an und dann das richtige Feld.'):'';
- $('eb').hidden=true;$('done').hidden=$('cancel').hidden=!ed;$('done').disabled=false;$('done').classList.remove('ready');if(ed)$('done').textContent=_('Speichern')}
+ $('done').hidden=$('cancel').hidden=!ed;$('done').disabled=false;$('done').classList.remove('ready');if(ed)$('done').textContent=_('Speichern')}
 function dput(n,q){
  const c=DC(),d={n,m:n?S.md||1:1,...q};if(n===25&&d.m===3)return;flush();
  let r=dplay(S.P,c,S.V),i=S.V.length-1,j;const open=r.cur?.i===i;
@@ -1435,7 +1433,7 @@ const drest=(q,L)=>CR()?cpt(q):q.sc;
 function dres(){
  defs();face();const r=dplay(S.P,DC(),S.V),D=r.done;if(!D||r.end){show('game');return dgame()}
  const w=D.U.find(u=>u.id===D.w),p=S.P.find(a=>a.id===D.p);
- $('rR').hidden=true;$('rN').textContent=_('Nächstes Leg');
+ $('eb').hidden=$('rR').hidden=true;$('rN').textContent=_('Nächstes Leg');
  $('rB').innerHTML=`<div class="rh" style="--c:${hue(w.m[0].col)}">${film()}<p class="lb">${[S.dc.sets?_('Satz {0}',D.sn):'',_('Leg {0}',D.no),D.sw?_('Satz gewonnen'):''].filter(Boolean).join(' · ')}</p><h1>${esc(_('{0} gewinnt',w.n))}</h1><p class="sub">${esc([S.cfg.teams?p.name:'',D.f?_('Finish {0}',D.f):'',_('{0} Darts',D.n)].filter(Boolean).join(' · '))}</p></div><div>${[...D.U].sort((a,b)=>b.sets-a.sets||b.legs-a.legs).map(q=>`<div class="g dg"><span></span><div class="ic">${dart(q.m[0].col)}</div><div class="nm"><b><span>${esc(q.n)}</span></b><small>${ustat(r,q)}${X1()?' · '+_('Rest')+' '+q.sc:''}</small></div><span class="ls">${S.dc.sets?_('Sätze')+' '+q.sets+' · ':''}${_('Legs')}</span><div class="num">${q.legs}</div></div>`.replace('<span></span>','')).join('')}</div><button class="lnk" id="rF">${_('Letzten Dart zurücknehmen')}</button>`;
  $('rF').onclick=dback;save()}
 const mpr=(r,m)=>dec(m.reduce((a,p)=>a+r.st[p.id].mk,0),m.reduce((a,p)=>a+r.st[p.id].v,0));
